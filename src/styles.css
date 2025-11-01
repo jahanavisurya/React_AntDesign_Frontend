@@ -1,0 +1,23 @@
+.ant-card {
+  height: 100%;
+}
+
+.app-header {
+  background: #001529;
+  color: white;
+  padding: 12px 24px;
+}
+
+.header-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+
+.brand {
+  color: white;
+  font-weight: 700;
+  font-size: 18px;
+}
